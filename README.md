@@ -15,7 +15,7 @@
 - **Experience:** 3+ years working on backend architecture, REST APIs, role-based access control (RBAC), caching/queues, and full-stack dashboards.
 - **Core Stack:** Node.js, Express.js, React.js, Redux, TypeScript, MySQL, MongoDB, Redis, AWS (EC2, S3), Linux & Nginx.
 - **Selected Production Work:** Built backend APIs and role-scoped workflows for [Trifit XPS](https://trifitxps.com) (multi-role sports performance platform) and consumer wellness services.
-- **Explore More:** [Portfolio](https://jitendra4545.github.io/) • [GitHub Projects](https://github.com/jitendra4545?tab=repositories) • [Resume](https://drive.google.com/file/d/1XzPt59GbCmh5TxvAM5eEjxSHSyYT6Xdb/view?usp=sharing)
+- **Explore More:** [Portfolio](https://jitendra4545.github.io/) • [GitHub Projects](https://github.com/jitendra4545?tab=repositories) • [Resume](https://drive.google.com/file/d/1An-KR8rkN1ha3mZfcFVcb_Bfsqtv41cV/view?usp=sharing)
 - **Reach Me:** [jitendraghadei154@gmail.com](mailto:jitendraghadei154@gmail.com) • [LinkedIn](https://www.linkedin.com/in/jitendra-kumar-ghadei-01424a228/)
 
 ---
